@@ -15,6 +15,7 @@ dependencies = [
     "fastapi[standard]",
     "httpx",
     "pwdlib[argon2]",
+    "PyJWT",
     "pytest-asyncio",
     "pytest",
     "ruff",
